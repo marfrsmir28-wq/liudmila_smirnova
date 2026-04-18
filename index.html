@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Людмила Смирнова — психоаналитический психотерапевт</title>
+  <meta name="description" content="Людмила Смирнова — дипломированный клинический психолог, психоаналитический психотерапевт, сертифицированный парный и семейный терапевт. Онлайн-консультации по всему миру." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkR4j8J1n1fG0z8Y+2dF1Qp1LQY7R3F2G8eA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root {
+      --bg: #FDF9F6;
+      --bg-secondary: #F0EBE6;
+      --accent: #8D7B6C;
+      --button: #6B5344;
+      --button-hover: #5A4438;
+      --text: #2C2A29;
+      --text-muted: #655E59;
+      --white: #FFFFFF;
+      --border: rgba(141, 123, 108, 0.18);
+      --shadow: 0 12px 32px rgba(44, 42, 41, 0.08);
+      --radius: 12px;
+      --container: 1180px;
+      --header-height: 76px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--container));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 88px 0;
+      scroll-margin-top: calc(var(--header-height) + 20px);
+    }
+
+    .section-alt {
+      background: var(--bg-secondary);
+    }
+
+    .section-head {
+      margin-bottom: 36px;
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      line-height: 1.15;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 4vw, 4.6rem);
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: clamp(1.9rem, 3vw, 3rem);
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .lead {
+      font-size: 1.08rem;
+      max-width: 720px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(14px);
+      background: rgba(253, 249, 246, 0.85);
+      border-bottom: 1px solid rgba(141, 123, 108, 0.12);
+    }
+
+    .header-inner {
+      height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .logo-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .logo-subtitle {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav a {
+      font-size: 0.96rem;
+      color: var(--text-muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav a:hover,
+    .nav a:focus-visible {
+      color: var(--text);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--bg-secondary);
+      color: var(--text);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--button);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(107, 83, 68, 0.18);
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: var(--button-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--button);
+      border: 1px solid rgba(107, 83, 68, 0.22);
+    }
+
+    .hero {
+      padding: 72px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 34px;
+      align-items: stretch;
+    }
+
+    .hero-card,
+    .card,
+    .price-card,
+    .education-card,
+    .contact-card,
+    .membership-card {
+      background: rgba(255,255,255,0.72);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--text);
+      margin-bottom: 20px;
+      max-width: 720px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0 28px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--bg-secondary);
+      color: var(--text);
+      font-size: 0.94rem;
+      border: 1px solid rgba(141, 123, 108, 0.14);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 8px;
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 18px;
+    }
+
+    .membership-card,
+    .contact-card,
+    .education-card {
+      padding: 28px;
+    }
+
+    .membership-list,
+    .education-list,
+    .contact-list,
+    .about-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .membership-list li,
+    .education-list li,
+    .contact-list li,
+    .about-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: var(--text-muted);
+    }
+
+    .membership-list i,
+    .education-list i,
+    .contact-list i,
+    .about-list i {
+      color: var(--accent);
+      margin-top: 4px;
+      width: 18px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+    }
+
+    .card {
+      padding: 30px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .query-card {
+      padding: 22px;
+      background: rgba(255,255,255,0.78);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 8px 24px rgba(44, 42, 41, 0.05);
+      min-height: 120px;
+    }
+
+    .query-card h3 {
+      font-size: 1.06rem;
+      margin-bottom: 8px;
+    }
+
+    .query-card p {
+      font-size: 0.96rem;
+    }
+
+    .prices-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .price-card {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .price-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .price-duration {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .price-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--button);
+      letter-spacing: -0.02em;
+    }
+
+    .price-note {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .cert-badge {
+      margin-top: 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: var(--bg-secondary);
+      border: 1px solid rgba(141, 123, 108, 0.16);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .contact-copy p + p {
+      margin-top: 12px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .socials {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+    }
+
+    .social-link {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--bg-secondary);
+      border: 1px solid rgba(141, 123, 108, 0.18);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--button);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .social-link:hover,
+    .social-link:focus-visible {
+      transform: translateY(-2px);
+      background: rgba(240, 235, 230, 0.9);
+    }
+
+    .site-footer {
+      padding: 24px 0 36px;
+      border-top: 1px solid rgba(141, 123, 108, 0.12);
+      background: var(--bg);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-note {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      max-width: 760px;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(44, 42, 41, 0.48);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+      z-index: 200;
+    }
+
+    .modal.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .modal-dialog {
+      width: min(100%, 560px);
+      background: var(--white);
+      border-radius: 20px;
+      box-shadow: 0 24px 70px rgba(44, 42, 41, 0.2);
+      border: 1px solid rgba(141, 123, 108, 0.14);
+      padding: 28px;
+      position: relative;
+      transform: translateY(10px);
+      transition: transform 0.25s ease;
+    }
+
+    .modal.is-open .modal-dialog {
+      transform: translateY(0);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--bg-secondary);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal h3 {
+      font-size: 1.8rem;
+      margin-bottom: 14px;
+      padding-right: 44px;
+    }
+
+    .modal p {
+      margin-bottom: 14px;
+    }
+
+    .modal-contacts {
+      display: grid;
+      gap: 12px;
+      margin: 20px 0 24px;
+    }
+
+    .modal-contact {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--bg-secondary);
+      color: var(--text);
+      border: 1px solid rgba(141, 123, 108, 0.14);
+    }
+
+    .modal small {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-grid,
+      .about-grid,
+      .contact-card,
+      .education-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .prices-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 860px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav {
+        position: absolute;
+        top: calc(100% + 10px);
+        right: 16px;
+        left: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        background: rgba(253, 249, 246, 0.98);
+        border: 1px solid rgba(141, 123, 108, 0.14);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        padding: 18px;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      }
+
+      .nav.is-open {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .header-cta {
+        display: none;
+      }
+
+      .cards-grid,
+      .prices-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card,
+      .membership-card,
+      .education-card,
+      .contact-card,
+      .card,
+      .price-card {
+        padding: 24px;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        width: min(100% - 20px, var(--container));
+      }
+
+      .hero {
+        padding-top: 44px;
+      }
+
+      .hero-actions,
+      .contact-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .modal-dialog {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="На главную">
+        <span class="logo-title">Людмила Смирнова</span>
+        <span class="logo-subtitle">Психоаналитический психотерапевт</span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О себе</a>
+        <a href="#requests">С чем работаю</a>
+        <a href="#formats">Форматы и цены</a>
+        <a href="#education">Образование</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <button class="btn btn-primary header-cta" data-open-modal>
+        Записаться
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <span class="eyebrow">Онлайн-консультации по всему миру</span>
+          <h1>Людмила Смирнова</h1>
+          <p class="hero-subtitle">
+            Дипломированный клинический психолог, психоаналитический психотерапевт,
+            сертифицированный парный и семейный терапевт.
+          </p>
+
+          <div class="hero-meta">
+            <span class="tag"><i class="fa-solid fa-user-group"></i> Работаю со взрослыми 20+</span>
+            <span class="tag"><i class="fa-solid fa-globe"></i> Онлайн по всему миру</span>
+            <span class="tag"><i class="fa-solid fa-brain"></i> Психоаналитический подход</span>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-open-modal>
+              <i class="fa-solid fa-calendar-check"></i>
+              Записаться онлайн
+            </button>
+            <a class="btn btn-secondary" href="#formats">
+              <i class="fa-solid fa-circle-info"></i>
+              Посмотреть форматы работы
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="membership-card">
+            <span class="eyebrow">Членство в ассоциациях</span>
+            <ul class="membership-list">
+              <li>
+                <i class="fa-solid fa-check"></i>
+                <span>Европейская Ассоциация развития Психоанализа и Психотерапии (Австрия, Вена)</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-check"></i>
+                <span>Сообщество TFP-терапевтов (РОТФП)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-copy">
+              <span class="eyebrow">Запись на консультацию</span>
+              <h3>Спокойное и профессиональное пространство для работы с важным</h3>
+              <p>
+                Психотерапевтическая работа строится бережно, с вниманием к внутренним конфликтам,
+                повторяющимся сценариям отношений, тревоге, кризисам и поиску опоры.
+              </p>
+            </div>
+            <div>
+              <div class="socials" aria-label="Социальные сети и мессенджеры">
+                <a href="#" class="social-link" aria-label="Telegram">
+                  <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="WhatsApp">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Email">
+                  <i class="fa-regular fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="card">
+          <span class="eyebrow">О себе</span>
+          <h2>Психоаналитический подход к глубокой и устойчивой внутренней работе</h2>
+          <p class="lead">
+            Я работаю в психоаналитическом подходе с людьми старше 20 лет. В фокусе — не только
+            симптом или конкретный кризис, но и глубинные причины переживаний: внутренние конфликты,
+            повторяющиеся сценарии в отношениях, тревога, утрата опоры, сложности с самооценкой и самореализацией.
+          </p>
+        </div>
+
+        <div class="card">
+          <ul class="about-list">
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Индивидуальная и парная работа в онлайн-формате.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Сопровождение в кризисных периодах, при тяжёлых эмоциональных состояниях и сложных жизненных переменах.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Работа с отношениями, тревогой, утратой смыслов, повторяющимися конфликтами и внутренней неустойчивостью.</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Онлайн по всему миру — в удобном и стабильном формате.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="requests">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">С чем работаю</span>
+          <h2>Запросы, с которыми можно обратиться</h2>
+          <p class="lead">
+            Работаю с личными, эмоциональными и relational-запросами, а также с тяжёлыми состояниями,
+            кризисами и ситуациями, в которых трудно найти внутреннюю опору.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="query-card">
+            <h3>Проблемы взаимоотношений мужчин и женщин</h3>
+            <p>Повторяющиеся сценарии, конфликты, трудности в близости, выборе партнёра и удержании отношений.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Неуверенность в себе / низкая самооценка</h3>
+            <p>Внутренняя неустойчивость, сомнения в себе, зависимость от оценки других, чувство собственной недостаточности.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Фобии, страхи, панические атаки, навязчивости, депрессии</h3>
+            <p>Работа с тревожными и депрессивными проявлениями, навязчивыми состояниями и сильным внутренним напряжением.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Кризис среднего возраста</h3>
+            <p>Переоценка жизни, потеря ориентиров, ощущение тупика, возрастные и экзистенциальные кризисы.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Тяжёлые состояния и переживания</h3>
+            <p>Тревога, сложные эмоции, внутренний надлом, утрата смыслов, ощущение пустоты или нестабильности.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Сложные жизненные ситуации</h3>
+            <p>Конфликты, кризисы, разрыв отношений, развод, смерть близкого, одиночество и трудные жизненные переходы.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Проблемы самореализации</h3>
+            <p>Трудности с выбором пути, ощущение нереализованности, потеря интереса, внутренние запреты и страх действия.</p>
+          </article>
+
+          <article class="query-card">
+            <h3>Психогенное бесплодие</h3>
+            <p>Психотерапевтическое сопровождение в деликатной и эмоционально сложной теме репродуктивных переживаний.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="formats">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Форматы и цены</span>
+          <h2>Подходящий формат работы</h2>
+          <p class="lead">
+            Возможны разовые консультации и регулярная терапия. Формат выбирается в зависимости от запроса,
+            глубины работы и актуальной жизненной ситуации.
+          </p>
+        </div>
+
+        <div class="prices-grid">
+          <article class="price-card">
+            <div class="price-title">
+              <div>
+                <h3>Психоаналитические консультации</h3>
+                <p class="price-duration">От 1 до 10 встреч</p>
+              </div>
+            </div>
+            <div class="price-value">По запросу</div>
+            <p class="price-note">Подходит для первичного обращения, уточнения запроса и краткосрочной работы.</p>
+          </article>
+
+          <article class="price-card">
+            <div class="price-title">
+              <div>
+                <h3>Индивидуальная психотерапия</h3>
+                <p class="price-duration">50 минут, 1–3 раза в неделю</p>
+              </div>
+            </div>
+            <div class="price-value">6000 ₽ / €60</div>
+            <p class="price-note">Регулярная глубинная работа с эмоциональными состояниями, отношениями и внутренними конфликтами.</p>
+          </article>
+
+          <article class="price-card">
+            <div class="price-title">
+              <div>
+                <h3>Парная терапия</h3>
+                <p class="price-duration">70 минут</p>
+              </div>
+            </div>
+            <div class="price-value">9000 ₽ / €90</div>
+            <p class="price-note">Для пар, которые хотят разобраться в динамике отношений, конфликтах и способах быть в контакте друг с другом.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="education">
+      <div class="container education-grid">
+        <div class="education-card">
+          <span class="eyebrow">Образование</span>
+          <h2>Профессиональная база</h2>
+          <ul class="education-list">
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>МПГУ — Психология развития</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>МИП — Клинический психолог</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="education-card">
+          <span class="eyebrow">Курсы и повышение квалификации</span>
+          <h2>Ключевые направления подготовки</h2>
+          <ul class="education-list">
+            <li><i class="fa-solid fa-book-open"></i><span>Психоаналитический взгляд на терапию травмы</span></li>
+            <li><i class="fa-solid fa-book-open"></i><span>Терапия отношений</span></li>
+            <li><i class="fa-solid fa-book-open"></i><span>Введение в TFP (терапия, фокусированная на переносе)</span></li>
+            <li><i class="fa-solid fa-book-open"></i><span>Нарциссическое расстройство личности</span></li>
+            <li><i class="fa-solid fa-book-open"></i><span>Психоаналитическая работа с парой</span></li>
+            <li><i class="fa-solid fa-book-open"></i><span>Современные психоаналитические подходы в клинической практике</span></li>
+          </ul>
+          <div class="cert-badge">
+            <i class="fa-solid fa-award"></i>
+            Более 30 сертификатов повышения квалификации (2021–2024)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contact-wrap">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="eyebrow">Контакты и запись</span>
+            <h2>Запись на консультацию</h2>
+            <p>
+              Для первичного контакта можно использовать кнопку записи. Сейчас сайт остаётся статическим:
+              без сложных форм и без подключения бэкенда.
+            </p>
+            <p>
+              В следующей версии сюда можно добавить реальные ссылки, активные контакты, форму заявки
+              или интеграцию с Telegram / email.
+            </p>
+            <div class="contact-actions">
+              <button class="btn btn-primary" data-open-modal>
+                <i class="fa-solid fa-paper-plane"></i>
+                Записаться
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div class="socials" aria-label="Контакты">
+              <a href="#" class="social-link" aria-label="Telegram">
+                <i class="fa-brands fa-telegram"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Email">
+                <i class="fa-regular fa-envelope"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Людмила Смирнова. Все права защищены.</p>
+      <p class="footer-note">
+        В случае экстренного состояния или угрозы жизни необходимо немедленно обратиться за срочной помощью: 112.
+      </p>
+    </div>
+  </footer>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Закрыть окно">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <h3 id="modalTitle">Запись на консультацию</h3>
+      <p>
+        Для записи на консультацию можно связаться удобным способом. Пока контакты оставлены в демонстрационном формате.
+      </p>
+
+      <div class="modal-contacts">
+        <div class="modal-contact">
+          <i class="fa-brands fa-telegram"></i>
+          <div>
+            <strong>Telegram</strong>
+            <small>@lyudmila_smirnova_psy</small>
+          </div>
+        </div>
+
+        <div class="modal-contact">
+          <i class="fa-regular fa-envelope"></i>
+          <div>
+            <strong>Email</strong>
+            <small>lyudmila@psyhelp.ru</small>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        Либо можно оставить свой Telegram в будущей контактной форме, и Людмила свяжется с вами.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const siteNav = document.getElementById('site-nav');
+    const modal = document.getElementById('bookingModal');
+    const openModalButtons = document.querySelectorAll('[data-open-modal]');
+    const closeModalButton = document.getElementById('closeModal');
+    const yearEl = document.getElementById('year');
+
+    yearEl.textContent = new Date().getFullYear();
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = siteNav.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        siteNav.classList.remove('is-open');
+        if (menuToggle) {
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    function openModal() {
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    openModalButtons.forEach(button => {
+      button.addEventListener('click', openModal);
+    });
+
+    closeModalButton.addEventListener('click', closeModal);
+
+    modal.addEventListener('click', (event) => {
+      if (event.target === modal) {
+        closeModal();
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
